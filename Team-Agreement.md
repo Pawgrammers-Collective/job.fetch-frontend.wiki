@@ -2,25 +2,25 @@
 
 ## Group Members
 
-Johnny Backus, Xin Deng, Jessica Hopkins, Brendan Huddleston
+Kyle Aleman, Johnny Backus, Xin Deng, Brendan Huddleston
 
 ## Cooperation Plan
 
 Every person on your team is an asset. This is your chance to discover the hidden strengths and areas for growth for each team member.
 
 1. What are the key strengths of each person on the team?
-   - Johnny: Equally bad at all aspects of coding, but reasonably good at breaking down complex tasks into smaller functions.
-   - Jessica: Agile, stand ups
+   - Johnny: Equally bad at all aspects of coding, but reasonably good at reading docs and learning API req’s.
+   - Kyle: Efficient reading of code and breaking down logic
    - Brendan: CSS, Work ethic
    - Xin: Turns in things, also equally bad at coding here, can help with syntax check
 1. How can you best utilize these strengths in the execution of your project?
 
-- To optimize the team's performance in the project, Johnny's general coding skills can be used for tasks that require basic coding knowledge, while Jessica's expertise in project management and communication can facilitate Agile practices and team coordination. Brendan's proficiency in CSS can be applied to front-end development, and his strong work ethic ensures commitment to tasks. Xin's reliability in meeting deadlines should be utilized for maintaining project timelines.
+- To optimize the team's performance in the project, Johnny's general coding skills can be used for tasks that require basic coding knowledge, while Brendan’s proficiency in CSS can be applied to front-end development, and his strong work ethic ensures commitment to tasks. Kyle’s ability to read code and breakdown logic would also be helpful in catching errors in our app functionality. Xin's reliability in meeting deadlines should be utilized for maintaining project timelines.
 
 1. In which professional competencies do you each want to develop greater strength?
 
-   - Johnny: Collaboration
-   - Jessica: Networking and Technical Skills
+   - Johnny: Craft Competency: Technical
+   - Kyle: Networking
    - Brendan: Writing and Speaking clearly.
    - Xin: The Teamwork Competency: Collaboration
 
@@ -30,7 +30,6 @@ Every person on your team is an asset. This is your chance to discover the hidde
      - Document the project
      - Regular team meetings
    - Collaborative Tools and Documentation
-
    - Use Project management tools
      - Task Distribution
    - Define roles and responsibilities
@@ -146,6 +145,8 @@ Plan out what your team’s Git workflow looks like for coding tasks.
       - JS
       - Configs
       - CSS
+      - Bootstrap
+      - React
 
 2. How will you share the repository with your teammates?
 
@@ -158,10 +159,10 @@ Plan out what your team’s Git workflow looks like for coding tasks.
 4. Will you be using a PR review workflow? If so, consider:
 
       - How many people must review a PR?
-        - Everyone
+        - At least one other person
       - Who merges PRs?
 
-        - The one who owns the main repo: Xin
+        -Anyone can merge
 
       - How often will you merge?
         - Whenever we get a working code.
